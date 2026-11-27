@@ -1,8 +1,8 @@
-export const text = `You could have skipped. The first line is not a hook; it is a man looking for his keys. Most readers give that about four seconds.
+export const text = `Somewhere in the middle of this you shifted in your chair. The chair has been holding you for a while now, and it has gone warm in the shape of you.
 
-You gave it longer. You stayed while he found them under the mail, and you did not think less of him for losing them, and when he finally got out the door you went with him to the car.
+That warm chair is the real audience. Not an abstract reader, not a rubric — a body that has been sitting still long enough to leave a mark on the furniture.
 
-That is not a small thing. Attention is the only currency here, and you spent some.
+So thank you, body in the chair. Thank you for the patience in your shoulders, for not getting up.
 
-I hope the rest of your queue is lighter. I hope the next entry opens with a hook and you get to rest.
+When this is over, stand. Roll the shoulders back. The chair will cool down on its own, the way chairs do, ungrateful and content.
 `;
