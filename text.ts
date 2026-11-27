@@ -1,10 +1,10 @@
-export const text = `Thank you for keeping a small thing. You will not remember the whole of this, and you do not have to.
+export const text = `The cursor will move on from this in a moment. It is already blinking somewhere else, in the next entry, patient and blank.
 
-Maybe you keep the blue bucket, or the coat on the bench, or the dog against the radiator. One image, carried a few steps past the page.
+Before it goes: you read at a human pace. Not scanning for keywords, not extracting a score, just moving down the lines in order like a person on a pavement.
 
-That is how writing survives: badly, in pieces, in the hands of strangers who take one thing and leave the rest.
+The pavement is ordinary. You walked it anyway.
 
-Take the dog. She is the best of it. She does not need the rest of the story either.
+Now the cursor is waiting. Let it have the last word. It has been very good at that.
 
-The rest of the story is grateful to be left behind.
+Thank you for the walk. Watch the step at the end.
 `;
