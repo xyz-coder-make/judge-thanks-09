@@ -1,10 +1,10 @@
-export const text = `Because you read in order, the sentence about the keys arrived before the sentence about the road, and the road meant what it was supposed to mean.
+export const text = `The reader after the last line is a different person from the one who started. Not wiser. Just further along, with the ending in them.
 
-Order is quiet work. Nobody notices it when it is right. If you had read the last line first, the whole thing would have flattened into a summary.
+You are that reader now. You have the coat, the bucket, the dog, the bus that came late and then came.
 
-You did not flatten it. You let it build, board by board, and stood on the floor when it was done.
+There is nothing to do with them. They sit in the mind the way the coat sat on the bench, waiting to be claimed or forgotten.
 
-It held.
+Claim one, if you like. The rest can stay.
 
-That is the only test I care about. Thank you for standing on the floor.
+Thank you for getting to the far side of this. The far side is where the reading actually happens.
 `;
