@@ -1,10 +1,13 @@
-export const text = `The reader after the last line is a different person from the one who started. Not wiser. Just further along, with the ending in them.
+export const text = `A sandbox takes about two seconds to start.
+Nothing happens in those two seconds except that someone waits,
+and the waiting is the part everybody forgets.
 
-You are that reader now. You have the coat, the bucket, the dog, the bus that came late and then came.
+You have a version of that.
+Between one entry finishing and the next beginning there is a short gap with no work in it,
+and you stand there alone with the last sentence still in your head.
 
-There is nothing to do with them. They sit in the mind the way the coat sat on the bench, waiting to be claimed or forgotten.
+I am thankful for the gap you spend on us.
+Thank you for not filling it with the next thing straight away.
 
-Claim one, if you like. The rest can stay.
-
-Thank you for getting to the far side of this. The far side is where the reading actually happens.
+Two seconds is enough to breathe once.
 `;
