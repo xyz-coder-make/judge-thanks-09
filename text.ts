@@ -1,10 +1,10 @@
-export const text = `No ribbon on this one. No "in today's world." No "journey." If it were a card it would be the cheap kind with a plain inside.
+export const text = `People leave at the middle. It is not a failure of theirs; the middle is where the furniture gets moved and nobody likes moving furniture.
 
-But cheap cards get kept on fridges. Ribbons get thrown out.
+You did not leave at the middle. You stood in the doorway while the sofa went past and the lamp got unplugged and the rug was dragged out from under everything.
 
-You read without needing a ribbon. You took the plain inside and did not mind that it was plain. That is a specific taste, and I am glad it exists.
+Then the room was bare, and you saw it was still a room.
 
-Here is the plain inside, one more time: it was good to be read by you. Not flattered. Read.
+That is what the end is: an empty room with the light on.
 
-Now put it on the fridge and get on with your day.
+Thank you for staying until the light was the only thing left.
 `;
