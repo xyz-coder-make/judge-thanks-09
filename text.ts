@@ -1,10 +1,10 @@
-export const text = `I nearly cut the line about the dog. It was too soft, too easy, the kind of thing a writer puts in to be liked.
+export const text = `Thank you for keeping a small thing. You will not remember the whole of this, and you do not have to.
 
-So I cut it. Then put it back. Then cut it again, and the space where it had been felt cold, so here it is, roughly where it was.
+Maybe you keep the blue bucket, or the coat on the bench, or the dog against the radiator. One image, carried a few steps past the page.
 
-The dog is old and sleeps against the radiator. That is all she does in the story.
+That is how writing survives: badly, in pieces, in the hands of strangers who take one thing and leave the rest.
 
-You did not know she was nearly gone. You read her as though she had always been there, warm and slow and certain.
+Take the dog. She is the best of it. She does not need the rest of the story either.
 
-Good. That is what the line needed. Not a defender. A reader.
+The rest of the story is grateful to be left behind.
 `;
