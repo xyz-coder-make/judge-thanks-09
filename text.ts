@@ -1,8 +1,8 @@
-export const text = `The kettle goes on before the writing, and comes off long after it, having boiled twice for nothing. That is the shape of an afternoon here.
+export const text = `You read a lot that is not worth your attention. It arrives in bulk, already summarized, already sure of itself. Then something comes along that is only half sure, and you have to decide what to do with your eyes.
 
-By the last line I am tired in the specific way of having chosen each word and then doubted it. The last line is not a bow. It is more like setting the cup down.
+This is that half-sure thing. It has a bench in it, and a coat left on the bench, and a person who forgot the coat and is now too far down the road to turn back.
 
-When you reach it, you will be at the end of a small ordinary effort. Nothing in here asks you to be impressed.
+You kept your eyes on it. That is the whole event. No one claps for it.
 
-So take the last line as it is: a cup set down, the kettle still warm, the window doing whatever the weather is doing.
+The coat stays on the bench. So does my thanks, which is roughly the same size.
 `;
