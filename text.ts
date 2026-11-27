@@ -1,8 +1,10 @@
-export const text = `Somewhere in the middle of this you shifted in your chair. The chair has been holding you for a while now, and it has gone warm in the shape of you.
+export const text = `Attention lands where it lands. You could have put it on the title, the clever bit, the sentence with the semicolon. Instead it went to the bucket by the door and stayed there.
 
-That warm chair is the real audience. Not an abstract reader, not a rubric — a body that has been sitting still long enough to leave a mark on the furniture.
+The bucket is blue and chipped and has held rain for three days. Nothing happens to it. That is the point of the bucket.
 
-So thank you, body in the chair. Thank you for the patience in your shoulders, for not getting up.
+You looked at a thing that does not move and let it be enough.
 
-When this is over, stand. Roll the shoulders back. The chair will cool down on its own, the way chairs do, ungrateful and content.
+I keep thinking about that. Most of the world is buckets. The rest is noise dressed as news.
+
+Thank you for looking at the bucket.
 `;
