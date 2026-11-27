@@ -1,10 +1,10 @@
-export const text = `The next one in the pile will be nervous too. You will be able to tell. The sentences will be a bit stiff, the jokes will arrive early, someone will have tried very hard.
+export const text = `This note comes from the middle of the stack, where the paper is warm from the ones above it. There is no window here. There is a lamp and a lot of edges.
 
-Be kind to it. It does not know the pile the way you do.
+You brought the stack down to this one and gave it a clean look. The edges went soft for a minute.
 
-You were kind to this one, or at least patient, which is most of kindness on a Tuesday.
+I do not have a metaphor that improves on that. You took something from a stack and made it single.
 
-I cannot thank you for the next one. But I can promise it is trying.
+So: thanks from the middle, anonymously, from all the pages that have been warm and then put down.
 
-That is the whole note. A hand on the shoulder, passing in a corridor, from one nervous thing to someone who has read a lot of them.
+The lamp stays on for the next one.
 `;
