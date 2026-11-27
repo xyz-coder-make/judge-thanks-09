@@ -1,10 +1,10 @@
-export const text = `There is a paragraph near the end that waits. It does not rush to make its point. It lets you get there on your own feet.
+export const text = `No ribbon on this one. No "in today's world." No "journey." If it were a card it would be the cheap kind with a plain inside.
 
-You got there. I can tell, because you are here, past it, still reading.
+But cheap cards get kept on fridges. Ribbons get thrown out.
 
-A paragraph that waits is a small gamble. It assumes the reader will stay. Most writing does not trust that.
+You read without needing a ribbon. You took the plain inside and did not mind that it was plain. That is a specific taste, and I am glad it exists.
 
-So the paragraph and I are both slightly in your debt. It waited, you arrived, and nothing had to be explained.
+Here is the plain inside, one more time: it was good to be read by you. Not flattered. Read.
 
-That is the transaction. It is finished now. You can go.
+Now put it on the fridge and get on with your day.
 `;
