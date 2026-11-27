@@ -1,12 +1,15 @@
-export const text = `The cursor sat at the bottom of my page a long while.
-Then it moved on.
-You had hundreds of others waiting and you gave this one a slow read anyway.
+export const text = `My first sentence sits on the page with a cursor blinking after it.
+I type it nervous and fast, then leave it alone.
+The cursor keeps its slow beat.
+You read the next line anyway.
 
-Small thing to notice, a page that stays still.
-I think you read slowly on purpose.
-That kind of attention takes an hour and some quiet,
-and an hour is not free.
+That first sentence is small and a little crooked.
+It sits there like a thumbprint.
+I see your eyes moving past it, then back.
+The cursor holds still.
+You give the page another minute.
 
-Thank you.
-Plain thanks, said once.
-The kettle has gone cold on the stove and I have not gotten up to click it back on.`;
+I wanted you to have this note.
+Thank you for the minute.
+The cursor blinks.
+My hand is still on the page.`;
