@@ -1,10 +1,10 @@
-export const text = `People leave at the middle. It is not a failure of theirs; the middle is where the furniture gets moved and nobody likes moving furniture.
+export const text = `Somewhere above this there is a pile, and below it a pile, and you are the only thing between them.
 
-You did not leave at the middle. You stood in the doorway while the sofa went past and the lamp got unplugged and the rug was dragged out from under everything.
+You work through it. Entry, entry, entry. Some are good and some are not and you give each one the same few minutes, which is a kind of fairness that nobody films.
 
-Then the room was bare, and you saw it was still a room.
+I got my few minutes. You gave them plainly.
 
-That is what the end is: an empty room with the light on.
+So here is a plain thing back: the pile is not who you are. It is just what is in front of you. When it thins, there is a window, and a cup, and a chair that does not care about any of it.
 
-Thank you for staying until the light was the only thing left.
+Reach the window, eventually.
 `;
