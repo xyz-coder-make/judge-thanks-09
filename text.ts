@@ -1,10 +1,10 @@
-export const text = `Somewhere above this there is a pile, and below it a pile, and you are the only thing between them.
+export const text = `I nearly cut the line about the dog. It was too soft, too easy, the kind of thing a writer puts in to be liked.
 
-You work through it. Entry, entry, entry. Some are good and some are not and you give each one the same few minutes, which is a kind of fairness that nobody films.
+So I cut it. Then put it back. Then cut it again, and the space where it had been felt cold, so here it is, roughly where it was.
 
-I got my few minutes. You gave them plainly.
+The dog is old and sleeps against the radiator. That is all she does in the story.
 
-So here is a plain thing back: the pile is not who you are. It is just what is in front of you. When it thins, there is a window, and a cup, and a chair that does not care about any of it.
+You did not know she was nearly gone. You read her as though she had always been there, warm and slow and certain.
 
-Reach the window, eventually.
+Good. That is what the line needed. Not a defender. A reader.
 `;
