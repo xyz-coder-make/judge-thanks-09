@@ -1,8 +1,10 @@
-export const text = `You read a lot that is not worth your attention. It arrives in bulk, already summarized, already sure of itself. Then something comes along that is only half sure, and you have to decide what to do with your eyes.
+export const text = `This is short because it should be. Anything longer would start explaining itself.
 
-This is that half-sure thing. It has a bench in it, and a coat left on the bench, and a person who forgot the coat and is now too far down the road to turn back.
+You held it together, though. You read the parts that do not shine and did not skip to the shine, because there is no shine, only a row of small solid facts set next to each other.
 
-You kept your eyes on it. That is the whole event. No one claps for it.
+Here they are: a bus that is late, a woman counting coins at a counter, the driver waiting without sighing. That is the entire scene.
 
-The coat stays on the bench. So does my thanks, which is roughly the same size.
+Thank you for not asking it to be more than a scene.
+
+Then you move on, and the bus finally comes, and nobody in the story knows you were there.
 `;
