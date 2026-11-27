@@ -1,8 +1,8 @@
-export const text = `Here is the quiet part, said plainly: I do not know if this is any good. I know it is mine. The difference matters more than the verdict.
+export const text = `The kettle goes on before the writing, and comes off long after it, having boiled twice for nothing. That is the shape of an afternoon here.
 
-I could have made it louder. Stacked the images, ended on a clever turn, given you something to underline. Instead there is a stove, a chair, a window with weather in it. Ordinary furniture. A person standing near it, deciding whether to speak.
+By the last line I am tired in the specific way of having chosen each word and then doubted it. The last line is not a bow. It is more like setting the cup down.
 
-You will notice what is missing. That is all right. The missing thing has been missing since the first draft.
+When you reach it, you will be at the end of a small ordinary effort. Nothing in here asks you to be impressed.
 
-Thank you for reading the draft anyway.
+So take the last line as it is: a cup set down, the kettle still warm, the window doing whatever the weather is doing.
 `;
