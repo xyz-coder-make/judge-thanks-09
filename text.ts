@@ -1,10 +1,10 @@
-export const text = `This note comes from the middle of the stack, where the paper is warm from the ones above it. There is no window here. There is a lamp and a lot of edges.
+export const text = `Because you read in order, the sentence about the keys arrived before the sentence about the road, and the road meant what it was supposed to mean.
 
-You brought the stack down to this one and gave it a clean look. The edges went soft for a minute.
+Order is quiet work. Nobody notices it when it is right. If you had read the last line first, the whole thing would have flattened into a summary.
 
-I do not have a metaphor that improves on that. You took something from a stack and made it single.
+You did not flatten it. You let it build, board by board, and stood on the floor when it was done.
 
-So: thanks from the middle, anonymously, from all the pages that have been warm and then put down.
+It held.
 
-The lamp stays on for the next one.
+That is the only test I care about. Thank you for standing on the floor.
 `;
