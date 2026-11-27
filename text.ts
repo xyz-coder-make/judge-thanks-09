@@ -1,8 +1,8 @@
-export const text = `There is a moment before you begin where nothing has been decided. The text sits there. You have not yet found the flat sentence in the middle, or the place where the image goes one step too far. You will find both. You always do.
+export const text = `You will read this twice, maybe. The first time to see what it is, the second to see whether it holds. That second pass is the one I am writing toward.
 
-What I want to say is smaller than a thank-you. It is this: you did not open the ending first. You let the thing arrive in the order it was built, which is the only order that lets a sentence mean anything.
+On the second pass you notice the joins. The word I used to get from the kitchen to the window. The comma doing too much work. You notice without keeping score.
 
-So the flat sentence will be flat in your company, and the too-far image will go too far, and neither will be a scandal.
+Most things are only checked once, for the gist, and then quoted badly. A second pass is a kind of shelter. It says: not so fast, there is still something here.
 
-Then the page ends, and the room comes back.
+I did not make it perfect. You did not need it to be.
 `;
