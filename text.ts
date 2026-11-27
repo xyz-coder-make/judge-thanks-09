@@ -1,10 +1,8 @@
-export const text = `This is short because it should be. Anything longer would start explaining itself.
+export const text = `You could have skipped. The first line is not a hook; it is a man looking for his keys. Most readers give that about four seconds.
 
-You held it together, though. You read the parts that do not shine and did not skip to the shine, because there is no shine, only a row of small solid facts set next to each other.
+You gave it longer. You stayed while he found them under the mail, and you did not think less of him for losing them, and when he finally got out the door you went with him to the car.
 
-Here they are: a bus that is late, a woman counting coins at a counter, the driver waiting without sighing. That is the entire scene.
+That is not a small thing. Attention is the only currency here, and you spent some.
 
-Thank you for not asking it to be more than a scene.
-
-Then you move on, and the bus finally comes, and nobody in the story knows you were there.
+I hope the rest of your queue is lighter. I hope the next entry opens with a hook and you get to rest.
 `;
