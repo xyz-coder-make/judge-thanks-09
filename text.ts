@@ -1,10 +1,10 @@
-export const text = `Attention lands where it lands. You could have put it on the title, the clever bit, the sentence with the semicolon. Instead it went to the bucket by the door and stayed there.
+export const text = `There is a paragraph near the end that waits. It does not rush to make its point. It lets you get there on your own feet.
 
-The bucket is blue and chipped and has held rain for three days. Nothing happens to it. That is the point of the bucket.
+You got there. I can tell, because you are here, past it, still reading.
 
-You looked at a thing that does not move and let it be enough.
+A paragraph that waits is a small gamble. It assumes the reader will stay. Most writing does not trust that.
 
-I keep thinking about that. Most of the world is buckets. The rest is noise dressed as news.
+So the paragraph and I are both slightly in your debt. It waited, you arrived, and nothing had to be explained.
 
-Thank you for looking at the bucket.
+That is the transaction. It is finished now. You can go.
 `;
