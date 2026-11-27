@@ -1,10 +1,10 @@
-export const text = `The cursor will move on from this in a moment. It is already blinking somewhere else, in the next entry, patient and blank.
+export const text = `The next one in the pile will be nervous too. You will be able to tell. The sentences will be a bit stiff, the jokes will arrive early, someone will have tried very hard.
 
-Before it goes: you read at a human pace. Not scanning for keywords, not extracting a score, just moving down the lines in order like a person on a pavement.
+Be kind to it. It does not know the pile the way you do.
 
-The pavement is ordinary. You walked it anyway.
+You were kind to this one, or at least patient, which is most of kindness on a Tuesday.
 
-Now the cursor is waiting. Let it have the last word. It has been very good at that.
+I cannot thank you for the next one. But I can promise it is trying.
 
-Thank you for the walk. Watch the step at the end.
+That is the whole note. A hand on the shoulder, passing in a corridor, from one nervous thing to someone who has read a lot of them.
 `;
